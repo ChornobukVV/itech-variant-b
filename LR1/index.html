@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Довідник студента ХНУРЕ — HTML</title>
+</head>
+<body>
+  <header>
+    <h1>Довідник студента ХНУРЕ</h1>
+    <p>Лабораторна робота №1 · Варіант 4</p>
+  </header>
+  <main>
+    <section>
+      <h2>1. Форматований текст</h2>
+      <p>Загальна кількість перестановок з <i>n</i> елементів дорівнює
+        <strong>добутку всіх цілих чисел</strong> від <i>1</i> до <i>n</i>:<br>
+        P<sub>n</sub> = 1&bull;2&bull;3&bull;&hellip;&bull;(n-2)&bull;(n-1)&bull;n.</p>
+      <p>Наприклад, P<sub>4</sub> = 24 &gt; 4<sup>2</sup>.</p>
+    </section>
+    <hr>
+    <section>
+      <h2>2. Дисципліни третього курсу</h2>
+      <p>Приклади дисциплін для студентів комп’ютерної інженерії.</p>
+      <dl>
+        <dt>Комп’ютерні мережі</dt><dd>Адресація вузлів, передавання даних і мережеві протоколи.</dd>
+        <dt>Операційні системи</dt><dd>Керування процесами, пам’яттю та файлами.</dd>
+        <dt>Бази даних</dt><dd>Проєктування реляційних схем і виконання SQL-запитів.</dd>
+        <dt>Архітектура комп’ютерів</dt><dd>Будова процесора, пам’яті та пристроїв введення й виведення.</dd>
+      </dl>
+    </section>
+    <hr>
+    <section>
+      <h2>3. Фрагмент періодичної системи</h2>
+      <table>
+        <caption>Періоди 2–3: групи 1, 2 і 13–18</caption>
+        <thead>
+          <tr><th scope="col">Період / група</th><th scope="col">1</th><th scope="col">2</th><th scope="col">13</th><th scope="col">14</th><th scope="col">15</th><th scope="col">16</th><th scope="col">17</th><th scope="col">18</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">2</th><td>3 Li</td><td>4 Be</td><td>5 B</td><td>6 C</td><td>7 N</td><td>8 O</td><td>9 F</td><td>10 Ne</td></tr>
+          <tr><th scope="row">3</th><td>11 Na</td><td>12 Mg</td><td>13 Al</td><td>14 Si</td><td>15 P</td><td>16 S</td><td>17 Cl</td><td>18 Ar</td></tr>
+        </tbody>
+      </table>
+      <p>У кожній комірці — атомний номер і символ елемента.</p>
+    </section>
+    <hr>
+    <section>
+      <h2>4. Анкета комплектуючих ПК</h2>
+      <form action="thanks.html" method="get">
+        <fieldset>
+          <legend>Конфігурація комп’ютера</legend>
+          <p><label>Процесор <input name="cpu" required></label></p>
+          <p><label>Відеокарта <input name="gpu"></label></p>
+          <p><label>Оперативна пам’ять, ГБ <input name="ram" type="number" min="1" max="1024" required></label></p>
+          <p><label>Тип накопичувача
+            <select name="drive" required>
+              <option value="">Оберіть тип</option>
+              <option value="nvme">NVMe SSD</option><option value="sata">SATA SSD</option><option value="hdd">HDD</option>
+            </select>
+          </label></p>
+          <p><label><input type="checkbox" name="wifi" value="yes"> Є модуль Wi-Fi</label></p>
+          <button type="submit">Надіслати</button>
+        </fieldset>
+      </form>
+    </section>
+    <hr>
+    <section>
+      <h2>5. Карта посилань ХНУРЕ</h2>
+      <p>Натисніть на потрібну частину зображення.</p>
+      <img src="nure-map.svg" width="300" height="144" alt="Університет, кафедра ЕОМ і розклад" usemap="#nure">
+      <map name="nure">
+        <area shape="rect" coords="0,0,299,45" href="https://nure.ua/" alt="Офіційний сайт ХНУРЕ">
+        <area shape="rect" coords="0,49,299,94" href="https://dec.nure.ua/" alt="Кафедра електронних обчислювальних машин">
+        <area shape="rect" coords="0,98,299,143" href="https://cist.nure.ua/ias/app/tt/f?p=778:2" alt="Розклад занять ХНУРЕ">
+      </map>
+    </section>
+  </main>
+  <footer><p>Чорнобук Володимир Вадимович · КІУКІу-25-1 · <a href="../">До переліку робіт</a></p></footer>
+</body>
+</html>

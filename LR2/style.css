@@ -1,0 +1,25 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #edf4ef; color: #1d3528; font: 1rem/1.6 system-ui, sans-serif; }
+h1, h2 { line-height: 1.2; }
+a { color: #155639; }
+.container { width: min(53rem, 100% - 2rem); margin-inline: auto; }
+.page-header { padding: 1.5rem 0; color: white; background: #234b3b; }
+#content { margin-block: 1.5rem; }
+.card { padding: 1.1rem; margin-block: 1rem; background: white; border: 1px solid #cddcd3; border-radius: .8rem; }
+.intro { position: relative; display: flow-root; padding-top: 2rem; }
+.badge { position: absolute; top: .7rem; right: 1rem; background: #e8eee2; padding: .15rem .65rem; border-radius: 1rem; }
+.illustration { float: left; width: min(46%, 360px); margin: 0 1rem .5rem 0; }
+.illustration img { display: block; width: 100%; height: auto; }
+figcaption { font-size: .9rem; }
+fieldset { border: 1px solid #cddcd3; }
+.choices { display: flex; flex-wrap: wrap; gap: .75rem; }
+.choices div { display: flex; align-items: center; gap: .2rem; }
+.choices input { accent-color: #225a3e; }
+.choices label { padding: .25rem .65rem; background: #e9f1ec; border-radius: .3rem; cursor: pointer; }
+.choices input:checked + label { color: white; background: #225a3e; }
+.choices input:focus-visible + label { outline: 2px solid #225a3e; outline-offset: 2px; }
+.diagram { display: flex; flex-wrap: wrap; gap: min(1.4vw, .65rem); list-style: none; padding: .6rem; margin: 0; max-width: 37rem; }
+.diagram li { flex: 1 1 0; min-width: 0; min-height: clamp(3rem, 10vw, 5.1rem); padding-left: .15rem; background: #ffca03; color: #152b1c; }
+.diagram li:nth-child(8) { flex-grow: 1.4; }
+.diagram li:first-child, .diagram li:last-child { background: #37c62c; }
+.diagram li:last-child { flex: 0 0 100%; }

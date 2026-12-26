@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Світ чотирьох стихій — CSS</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .subtitle { color: #e6f2ed; font-size: 1.1rem; }
+  </style>
+</head>
+<body>
+  <header class="page-header">
+    <div class="container">
+      <p>Лабораторна робота №2 · Варіант 1</p>
+      <h1>Світ чотирьох стихій</h1>
+      <p class="subtitle">Відмітьте стихії та перегляньте схему Flexbox.</p>
+    </div>
+  </header>
+  <main class="container" id="content">
+    <section class="card intro">
+      <span class="badge">Аватар</span>
+      <h2>Стихії та їхній баланс</h2>
+      <figure class="illustration">
+        <img src="images/elements.svg" width="360" height="220" alt="Символи води, землі, вогню і повітря">
+        <figcaption>Умовне зображення стихій</figcaption>
+      </figure>
+      <p>У світі Аватара існують чотири стихії: вода, земля, вогонь і повітря. Маги кожного народу розвивають мистецтво своєї стихії.</p>
+      <p><span style="color: #84421f; font-weight: bold;">Аватар</span> може опанувати всі чотири стихії. Його завдання — підтримувати рівновагу між народами й світом духів.</p>
+    </section>
+    <section class="card">
+      <h2>Вибір стихій</h2>
+      <fieldset>
+        <legend>Можна вибрати кілька варіантів</legend>
+        <div class="choices">
+          <div><input id="water" type="checkbox" checked><label for="water">Вода</label></div>
+          <div><input id="earth" type="checkbox"><label for="earth">Земля</label></div>
+          <div><input id="fire" type="checkbox"><label for="fire">Вогонь</label></div>
+          <div><input id="air" type="checkbox"><label for="air">Повітря</label></div>
+        </div>
+      </fieldset>
+    </section>
+    <section class="card">
+      <h2>Розташування елементів за зразком</h2>
+      <ol class="diagram" role="list">
+        <li>1</li><li>2</li><li>3</li><li>4</li><li>5</li><li>6</li><li>7</li><li>8</li><li>9</li>
+      </ol>
+    </section>
+  </main>
+  <footer class="container"><p>Чорнобук Володимир Вадимович · <a href="../">До переліку робіт</a></p></footer>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="220" viewBox="0 0 360 220">
+  <title>Чотири стихії</title>
+  <desc>Власна геометрична ілюстрація: хвилі, гори, полум’я та вітер.</desc>
+  <rect width="360" height="220" fill="#f7f7f0"/>
+  <path d="M180 0V220M0 110H360" stroke="#cbd2c9"/>
+  <g fill="none" stroke="#44738c" stroke-width="5" stroke-linecap="round">
+    <path d="M35 45Q50 28 65 45T95 45T125 45T145 45M35 62Q50 45 65 62T95 62T125 62T145 62"/>
+  </g>
+  <path d="M220 70L249 25L273 57L289 38L320 70Z" fill="#57734a"/>
+  <path d="M89 126C105 145 124 153 115 172C107 191 75 191 66 174C55 154 80 150 89 126Z" fill="#ac5937"/>
+  <path d="M89 153C96 162 106 171 98 178C86 185 77 175 82 167Z" fill="#ebc67b"/>
+  <g fill="none" stroke="#77867e" stroke-width="5" stroke-linecap="round">
+    <path d="M220 147H283C306 147 306 125 290 128M230 163H311M220 178H279C300 178 300 195 286 194"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="15" fill="#28352e" text-anchor="middle">
+    <text x="90" y="96">Вода</text><text x="270" y="96">Земля</text>
+    <text x="90" y="210">Вогонь</text><text x="270" y="210">Повітря</text>
+  </g>
+</svg>

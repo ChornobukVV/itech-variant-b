@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="144" viewBox="0 0 300 144">
+  <rect width="300" height="46" rx="6" fill="#17466d"/>
+  <rect y="49" width="300" height="46" rx="6" fill="#14564d"/>
+  <rect y="98" width="300" height="46" rx="6" fill="#613e63"/>
+  <g fill="white" font-family="sans-serif" font-size="17" text-anchor="middle">
+    <text x="150" y="29">Офіційний сайт ХНУРЕ</text>
+    <text x="150" y="78">Кафедра ЕОМ</text>
+    <text x="150" y="127">Розклад занять</text>
+  </g>
+</svg>
