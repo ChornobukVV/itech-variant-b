@@ -14,7 +14,7 @@
 
 **Дизайн і технічні вимоги.** Темно-зелена навігація, теплий світлий фон, системні шрифти. Семантичний HTML, CSS Grid, Flexbox та медіазапит для переходу від однієї колонки до двох. Мінімальна ширина перевірки — 320 CSS-пікселів. Цільові браузери — Edge, Firefox і Chrome. Хостинг — GitHub Pages.
 
-**Зовнішні матеріали.** Фотографії [Подолу](https://commons.wikimedia.org/wiki/File:2019-07-13_View_to_Poshtova_Square_and_Podil.jpg) та [Русанівського каналу](https://commons.wikimedia.org/wiki/File:2018-07-13_Rusanivka_Canal,_Kyiv.jpg) — Maksym Kozlenko, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); використано локальні копії меншого розміру. Точки початку маршрутів — [OpenStreetMap](https://www.openstreetmap.org/copyright). Посилання щодо транспорту — [Київський метрополітен](https://metro.kyiv.ua/). Тексти маршрутів підготовлено для цього сайту.
+**Зовнішні матеріали.** Фотографії [Подолу](https://commons.wikimedia.org/wiki/File:2019-07-13_View_to_Poshtova_Square_and_Podil.jpg) та [Русанівського каналу](https://commons.wikimedia.org/wiki/File:2018-07-13_Rusanivka_Canal,_Kyiv.jpg) — Maksym Kozlenko, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); використано локальні копії меншого розміру. Точки початку маршрутів — [OpenStreetMap](https://www.openstreetmap.org/copyright). Посилання щодо транспорту — [«Київ Цифровий»](https://kyiv.digital/). Тексти маршрутів підготовлено для цього сайту.
 
 **Ліцензія.** Код — [MIT](../LICENSE), фотографії — за ліцензією, зазначеною вище.
 
